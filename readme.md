@@ -49,6 +49,7 @@ El candidato debe utilizar una arquitectura organizada. Puede elegir entre:
 - Arquitectura en capas.
 - Arquitectura limpia (Clean Architecture).
 - Arquitectura hexagonal.
+
 Restricción: No se permite desarrollar toda la aplicación dentro de un único archivo o colocar toda la lógica en los controladores.
 
 
@@ -81,13 +82,21 @@ El candidato debe demostrar:
 
 # 5. Tecnologías permitidas
 El candidato puede seleccionar una combinación de tecnologías:
-Componente	Tecnologías
-Backend	Python, Java, Node.js, C#
-Base de datos	PostgreSQL, MySQL, SQLite
-API	REST
-Documentación	Swagger / OpenAPI
-Control de versiones	Git / GitHub
-Testing	Pytest, JUnit, Jest u otro
+
+Componente	Tecnologías.
+
+Backend: Python, Java, Node.js, C#,
+
+Base de datos:	PostgreSQL, MSQL, SQLite,
+
+API	REST,
+
+Documentación: 	Swagger / OpenAPI,
+
+Control de versiones:	Git / GitHub,
+
+Testing:	Pytest, JUnit, Jest u otro,
+
 No es obligatorio desarrollar frontend.
 
 # 6. Reglas y límites de la prueba
