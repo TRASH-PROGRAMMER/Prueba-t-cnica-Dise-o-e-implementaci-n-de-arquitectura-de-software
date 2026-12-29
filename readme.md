@@ -39,6 +39,7 @@ Estados permitidos:
 - IN_PROGRESS
 - RESOLVED
 - CLOSED
+
 Prioridades permitidas:
 - LOW
 - MEDIUM
