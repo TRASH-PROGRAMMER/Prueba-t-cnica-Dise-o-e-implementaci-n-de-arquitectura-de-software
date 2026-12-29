@@ -55,7 +55,9 @@ Restricción: No se permite desarrollar toda la aplicación dentro de un único 
 
 
 La solución debe separar como mínimo:
-Estructura arquitectónica esperada
+
+Estructura arquitectónica esperada:
+
 Presentation / Controllers
 
 Recibe solicitudes HTTP y devuelve respuestas.
@@ -101,21 +103,33 @@ Testing:	Pytest, JUnit, Jest u otro,
 No es obligatorio desarrollar frontend.
 
 # 6. Reglas y límites de la prueba
-Reglas obligatorias
+Reglas obligatorias:
 Estas condiciones deben respetarse durante el desarrollo.
-Regla	Límite
+
+Regla	Límite:
 Tiempo	Máximo 6 horas
+
 Integrantes	1 persona
-Microservicios	No permitidos
-Arquitectura	Una sola aplicación modular
-Base de datos	Una sola base de datos
-CRUD	Obligatorio
-API REST	Obligatoria
-Docker	Opcional
-Autenticación	No obligatoria
-Frontend	No obligatorio
-Pruebas unitarias	Mínimo 3
-Documentación	README obligatorio
+
+Microservicios:	No permitidos
+
+Arquitectura:	Una sola aplicación modular
+
+Base de datos:	Una sola base de datos
+
+CRUD: Obligatorio
+
+API REST:	Obligatoria
+
+Docker:	Opcional
+Autenticación:	No obligatoria
+
+Frontend:	No obligatorio
+
+Pruebas unitarias:	Mínimo 3
+
+Documentación:	README obligatorio
+
 Restricciones adicionales:
 - No se permite copiar un proyecto completo de Internet.
 - Se permite consultar documentación oficial.
@@ -128,14 +142,14 @@ Restricciones adicionales:
 
 # 7. Endpoints obligatorios
 
-La API debe implementar estos endpoints:
-Método	Endpoint	Resultado esperado
-POST	/api/tickets	Crear solicitud
-GET	/api/tickets	Listar solicitudes
-GET	/api/tickets/{id}	Consultar por ID
-PUT	/api/tickets/{id}/status	Actualizar estado
-DELETE	/api/tickets/{id}	Eliminar solicitud
-GET	/api/tickets?status=OPEN	Filtrar por estado
+| Método | Endpoint | Resultado esperado |
+|---|---|---|
+| POST | `/api/tickets` | Crear solicitud |
+| GET | `/api/tickets` | Listar solicitudes |
+| GET | `/api/tickets/{id}` | Consultar solicitud por ID |
+| PUT | `/api/tickets/{id}/status` | Actualizar estado de la solicitud |
+| DELETE | `/api/tickets/{id}` | Eliminar solicitud |
+| GET | `/api/tickets?status=OPEN` | Filtrar por estado|
 
 # 8. Reglas de negocio
 El candidato debe implementar estas reglas:
