@@ -1,6 +1,5 @@
 
-from ...domain.entities.solicitud import Solicitud
-
+from  domain.entities.solicitud import Solicitud
 class CreateTicketUseCase:
     def __init__(self, solicitud_repository):
         self.solicitud_repository = solicitud_repository
