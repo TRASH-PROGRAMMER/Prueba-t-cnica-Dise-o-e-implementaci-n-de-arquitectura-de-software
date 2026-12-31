@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+*.db
+.coverage
+htmlcov/
+
+# Local environment variables and secrets
+.env
+*.env
+backend/.env
+.env.local
+.env.*.local
+
+# Node & Angular
+node_modules/
+Front-end/node_modules/
+.angular/
+Front-end/.angular/
+dist/
+Front-end/dist/
+coverage/
+Front-end/coverage/
+.npm/
+
+# IDE and Editor settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.kilocode/
+
+# Windows & OS Artifacts
+*.lnk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Worktrees and Agent Scratches
+.worktrees/
+worktrees/
+.superpowers/
